@@ -1,0 +1,7 @@
+{
+  "name": "BrandMotion AI",
+  "description": "Professional AI-powered suite for designing static logos and generating high-quality cinematic animations using Gemini 3 and Veo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
